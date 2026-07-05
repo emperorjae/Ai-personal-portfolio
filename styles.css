@@ -1,0 +1,905 @@
+/* ==========================
+   RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+.header{
+
+    position:sticky;
+    top:0;
+
+    width:100%;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:20px 60px;
+
+    background:#0A192F;
+
+    box-shadow:0 2px 10px rgba(0,0,0,0.15);
+
+    z-index:1000;
+}
+
+/* ==========================
+   LOGO
+========================== */
+
+.logo{
+
+    color:white;
+
+    font-size:28px;
+    font-weight:700;
+
+    letter-spacing:1px;
+}
+
+/* ==========================
+   DESKTOP NAVIGATION
+========================== */
+
+.nav-links{
+
+    list-style:none;
+
+    display:flex;
+
+    gap:35px;
+}
+
+.nav-links a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:18px;
+
+    transition:0.3s ease;
+}
+
+.nav-links a:hover{
+
+    color:#64FFDA;
+}
+
+/* ==========================
+   MOBILE NAVIGATION
+========================== */
+
+.mobile-nav{
+
+    position:relative;
+
+    display:none;
+}
+
+.hamburger{
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+}
+
+/* Dropdown Menu */
+
+.mobile-links{
+
+    display:none;
+
+    list-style:none;
+
+    position:absolute;
+
+    top:45px;
+    right:0;
+
+    width:220px;
+
+    background:#475569;
+
+    border-radius:10px;
+
+    overflow:hidden;
+
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.mobile-links li a{
+
+    display:block;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 20px;
+
+    border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.mobile-links li a:hover{
+
+    background:#64748b;
+}
+
+/* Show menu on hover */
+
+.mobile-nav:hover .mobile-links{
+
+    display:block;
+}
+
+/* ==========================
+   MOBILE
+   Below 767px
+========================== */
+
+@media screen and (max-width:767px){
+
+    .desktop-nav{
+        display:none;
+    }
+
+    .mobile-nav{
+        display:block;
+    }
+
+    .header{
+        padding:20px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+}
+
+/* ==========================
+   TABLET
+   768px - 1027px
+========================== */
+
+@media screen and (min-width:768px) and (max-width:1027px){
+
+    .desktop-nav{
+        display:none;
+    }
+
+    .mobile-nav{
+        display:block;
+    }
+
+    .header{
+        padding:20px 40px;
+    }
+}
+
+/* ==========================
+   DESKTOP
+   1028px and above
+========================== */
+
+@media screen and (min-width:1028px){
+
+    .desktop-nav{
+        display:block;
+    }
+
+    .mobile-nav{
+        display:none;
+    }
+}
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    justify-content:space-between;
+    align-items:center;
+
+    padding:80px;
+
+    background:#0A192F;
+
+    gap:50px;
+}
+
+/* ==========================
+   HERO CONTENT
+========================== */
+
+.hero-content{
+
+    flex:1;
+}
+
+.hero-content h1{
+
+    font-size:3.5rem;
+
+    color:#64FFDA;
+
+    margin-bottom:15px;
+}
+
+.hero-content h2{
+
+    color:#f6f6f6;
+
+    margin-bottom:20px;
+
+    font-size:1.8rem;
+}
+
+.hero-content p{
+
+    color:#f6f6f6;
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+
+    max-width:600px;
+
+    margin-bottom:35px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+}
+
+.btn-primary,
+.btn-secondary{
+
+    text-decoration:none;
+
+    padding:14px 28px;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:0.3s ease;
+}
+
+.btn-primary{
+
+    background:#334155;
+
+    color:white;
+}
+
+.btn-primary:hover{
+
+    background:rgba(100, 255, 218,0.6);
+}
+
+.btn-secondary{
+
+    border:2px solid #334155;
+
+    color:white;
+}
+
+.btn-secondary:hover{
+
+    background:rgba(100, 255, 218,0.6);
+
+    color:white;
+}
+
+/* ==========================
+   HERO IMAGE
+========================== */
+
+.hero-image{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+}
+
+.hero-image img{
+
+    width:100%;
+
+    max-width:450px;
+
+    height:auto;
+
+    border-radius:20px;
+
+    object-fit:cover;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   TABLET
+========================== */
+
+@media screen and (min-width:768px) and (max-width:1027px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:60px 40px;
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+    }
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media screen and (max-width:767px){
+
+    .hero{
+
+        flex-direction:column;
+
+        text-align:center;
+
+        padding:50px 20px;
+    }
+
+    .hero-content h1{
+
+        font-size:2.5rem;
+    }
+
+    .hero-content h2{
+
+        font-size:1.4rem;
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+    }
+
+    .hero-image img{
+
+        max-width:320px;
+    }
+}
+/* ==========================
+   ABOUT SECTION
+========================== */
+
+.about{
+
+    padding:80px 10%;
+
+    background:#ffffff;
+}
+
+.about-container{
+
+    max-width:1000px;
+
+    margin:auto;
+}
+
+.about h2{
+
+    font-size:2.5rem;
+
+    color:#334155;
+
+    margin-bottom:30px;
+
+    text-align:center;
+}
+
+.about p{
+
+    font-size:1.1rem;
+
+    line-height:1.9;
+
+    color:#475569;
+
+    margin-bottom:25px;
+
+    text-align:justify;
+}
+
+.about strong{
+
+    color:#1e293b;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media screen and (max-width:767px){
+
+    .about{
+
+        padding:60px 20px;
+    }
+
+    .about h2{
+
+        font-size:2rem;
+    }
+
+    .about p{
+
+        font-size:1rem;
+        text-align:left;
+    }
+}
+/* ==========================
+   PROJECTS SECTION
+========================== */
+
+.projects{
+
+    padding:80px 10%;
+
+    background:#0A192F;;
+}
+
+.projects h2{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    color:#f6f6f6;
+
+    margin-bottom:50px;
+}
+
+/* ==========================
+   PROJECT GRID
+========================== */
+
+.projects-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:30px;
+}
+
+/* ==========================
+   PROJECT CARD
+========================== */
+
+.project-card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+
+    transition:0.3s ease;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+.project-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,0.12);
+}
+
+.project-card h3{
+
+    color:#1e293b;
+
+    margin-bottom:15px;
+}
+
+.project-summary{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+    margin-bottom:20px;
+}
+
+/* ==========================
+   TECH STACK
+========================== */
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+.tech-stack span{
+
+    background:#334155;
+
+    color:white;
+
+    padding:8px 14px;
+
+    border-radius:20px;
+
+    font-size:0.9rem;
+}
+
+/* ==========================
+   ACHIEVEMENTS
+========================== */
+
+.achievement-list{
+
+    margin-bottom:25px;
+}
+
+.achievement-list ul{
+
+    padding-left:20px;
+}
+
+.achievement-list li{
+
+    margin-bottom:10px;
+
+    color:#475569;
+
+    line-height:1.6;
+}
+
+/* ==========================
+   PROJECT BUTTON
+========================== */
+
+.project-btn{
+
+    margin-top:auto;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:#334155;
+
+    color:white;
+
+    padding:12px;
+
+    border-radius:8px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.project-btn:hover{
+
+    background:#0A192F;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media screen and (max-width:767px){
+
+    .projects{
+
+        padding:60px 20px;
+    }
+
+    .projects h2{
+
+        font-size:2rem;
+    }
+
+    .projects-container{
+
+        grid-template-columns:1fr;
+    }
+
+}
+/* ==========================
+   CONTACT SECTION
+========================== */
+
+.contact{
+
+    padding:80px 10%;
+
+    background:#ffffff;
+}
+
+.contact-container{
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+.contact h2{
+
+    text-align:center;
+
+    font-size:2.5rem;
+
+    color:#334155;
+
+    margin-bottom:15px;
+}
+
+.contact-intro{
+
+    text-align:center;
+
+    color:#64748b;
+
+    margin-bottom:40px;
+
+    line-height:1.8;
+}
+
+/* ==========================
+   CONTACT FORM
+========================== */
+
+.contact-form{
+
+    background:#f8fafc;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.form-group{
+
+    margin-bottom:20px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    color:#1e293b;
+
+    font-weight:600;
+}
+
+.form-group input,
+.form-group textarea{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #cbd5e1;
+
+    border-radius:8px;
+
+    font-size:1rem;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+
+    border-color:#334155;
+
+    box-shadow:0 0 5px rgba(51,65,85,0.2);
+}
+
+/* ==========================
+   SUBMIT BUTTON
+========================== */
+
+.submit-btn{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#334155;
+
+    color:white;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.submit-btn:hover{
+
+    background:#1e293b;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media screen and (max-width:767px){
+
+    .contact{
+
+        padding:60px 20px;
+    }
+
+    .contact h2{
+
+        font-size:2rem;
+    }
+
+    .contact-form{
+
+        padding:25px;
+    }
+
+}
+/* ==========================
+   FOOTER SECTION
+========================== */
+
+.footer{
+
+    background:#0A192F;
+
+    padding:40px 20px;
+
+    text-align:center;
+}
+
+/* ==========================
+   SOCIAL MEDIA ICONS
+========================== */
+
+.social-icons{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:20px;
+
+    flex-wrap:wrap;
+}
+
+.social-icons a{
+
+    width:50px;
+
+    height:50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-decoration:none;
+
+    background:#475569;
+
+    color:white;
+
+    border-radius:50%;
+
+    font-size:20px;
+
+    transition:0.3s ease;
+}
+
+.social-icons a:hover{
+
+    background:#38bdf8;
+
+    transform:translateY(-5px);
+}
+
+/* ==========================
+   COPYRIGHT TEXT
+========================== */
+
+.footer-text p{
+
+    color:white;
+
+    font-size:15px;
+
+    letter-spacing:0.5px;
+}
+
+/* ==========================
+   MOBILE
+========================== */
+
+@media screen and (max-width:767px){
+
+    .social-icons{
+
+        gap:12px;
+    }
+
+    .social-icons a{
+
+        width:45px;
+        height:45px;
+
+        font-size:18px;
+    }
+
+}

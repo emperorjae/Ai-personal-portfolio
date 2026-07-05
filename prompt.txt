@@ -1,0 +1,54 @@
+first line of prompts "Header section"
+ChatGPT  i'm a new web developer , i want you to build a header section for my portfolio website following these layout:
+- Name should display at the left side
+- Navigation menu items of (Home, About, Projects, Contact)
+- Make the header sticky
+- Use a not so bright but attractive color
+- The navigation links for mobile and tablets should be inside a hamburger or menu icon, when i hover on the menu icon the links should display
+- The media query for mobile is below 767px and for tablets 768-1027px
+-Desktop is 1028 and above 
+
+second line of prompts "hero section"
+
+chatgpt build a hero section using the following template
+-A professional photo on the hero section
+- hero section should have a link which shows or displays online cv/resume attachted to it and also an option to download cv/resume
+
+Third line of prompts "About-section"
+
+Build an about section with some personal details which includes 
+- state of origin enugu state nigeria 
+-My disciple or background biochemistry
+-Aspiring web developer and Ai engineer
+-Hobbies are playing football, playing video games like COD , Grandtheft, travelling ,Highlight on some importance of travelling .
+- some places i would love to visit are lourve, maldieves, Alula .
+-Let all be in two paragraphys
+
+Fourth line of prompt "project-section"
+
+chatgpt build /display in project card box a project section showing the projects i completed while learning html,CSS program,some of the projects i did are as follows: 
+- A personal portfolio site using only html
+- A personal portfolio website using both Html and CSS 
+- A consulting fir landing page called nexus
+-An Italian restaurant menu-section
+
+Each card should show a summary of what the project is set to solve 
+-it should show the technologies used in each 
+- it should show  brief points on how this was achieved from design to coding to delivery
+- it should have a live url link so when clicked on will take a user to a live page of the project
+
+fifth line of prompt "contact-section"
+
+chatgpt build a contact section it should include a contact form with labels and inputs and placeholders for the following:
+-first name 
+-last name
+-email
+-phone number
+-text area
+-submit button
+
+sixth line of prompt "footer-section"
+chatgpt thanks so far a a job well done in building each section as described.i want you to build a footer section
+-The footer section should contain the following below
+-social media icons
+-copyright icon name and year.
